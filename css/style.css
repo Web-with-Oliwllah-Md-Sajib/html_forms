@@ -1,0 +1,13 @@
+h2{
+	text-align: center;
+	background-color: seagreen;
+}
+
+table{
+	width: 80%;
+	border: 2px solid black;
+}
+th,td{
+	text-align: center;
+	border: 1px solid black;
+}
